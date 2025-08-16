@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>โลกของเด็กไอที</title>
+
+  <style>
+    @font-face {
+      font-family: 'Krub';
+      src: url('Krub/Krub-Regular.woff2') format('woff2'),
+           url('Krub/Krub-Regular.woff') format('woff');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'PlaywriteAUQLD';
+      src: url('Playwrite_AU_QLD/PlaywriteAUQLD-Regular.woff2') format('woff2'),
+           url('Playwrite_AU_QLD/PlaywriteAUQLD-Regular.woff') format('woff');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Krub', sans-serif;
+      background: url('pt360.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* intro video style */
+    #introContainer {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: black;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    #introVideo {
+      max-width: 100%;
+      max-height: 100%;
+      display: none;
+    }
+
+    #startBtn {
+      padding: 12px 25px;
+      font-size: 1.2rem;
+      background: #f28c28;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    #startBtn:hover {
+      transform: scale(1.05);
+      background: #d97418;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+      animation: fadeInDown 1.2s ease-out;
+    }
+    h1:lang(en), a:lang(en), .eng {
+      font-family: 'PlaywriteAUQLD', sans-serif;
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+      animation: fadeInUp 1.5s ease-out;
+    }
+
+    a.button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background-color: #ffffffcc;
+      color: #f28c28;
+      font-weight: bold;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      width: 280px;
+    }
+    a.button:hover {
+      background-color: #f28c28;
+      color: #fff;
+      transform: scale(1.05);
+    }
+    .button img {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      object-fit: cover;
+      animation: pulse 2s infinite ease-in-out;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      backdrop-filter: blur(6px);
+      background-color: rgba(0, 0, 0, 0.45);
+      padding: 35px 25px;
+      border-radius: 20px;
+      max-width: 90%;
+      width: 400px;
+    }
+
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.8rem; }
+      a.button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 10px 20px;
+      }
+      .button img { width: 22px; height: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Intro Video -->
+  <div id="introContainer">
+    <button id="startBtn">▶ เริ่ม</button>
+    <video id="introVideo" playsinline>
+      <source src="tsu.ac.th.mp4" type="video/mp4">
+      เบราว์เซอร์ของคุณไม่รองรับวิดีโอ
+    </video>
+  </div>
+
+  <!-- Main Content -->
+  <div id="mainContent" style="display:none;">
+    <div class="content">
+      <!-- หัวข้อใหญ่ -->
+      <h1>
+        ยินดีต้อนรับสู่โลกของ <span class="eng">Dekk_IT661</span>
+      </h1>
+
+      <!-- ปุ่มทั้งหมด -->
+      <div class="button-group">
+        <a href="https://www.tiktok.com/@dekk_it661?is_from_webapp=1&sender_device=pc" class="button" target="_blank">
+          <img src="360_F_979298347_zmhJEKFPR3QwGjHWaSi3Zfv9oWWPFPlf.jpg" alt="TikTok Logo">
+          ไปที่ TikTok ของเรา
+        </a>
+
+        <a href="https://scidi.tsu.ac.th/course/bscit" class="button" target="_blank">
+          <img src="logo.jpg" alt="BSC.IT Logo">
+          เยี่ยมชมเพจสาขา BSC.IT
+        </a>
+
+        <a href="https://scidi.tsu.ac.th/" class="button" target="_blank">
+          <img src="SciLogo.png" alt="Science Faculty Logo">
+          เว็บไซต์คณะวิทยาศาสตร์
+        </a>
+
+        <a href="https://www.instagram.com/dekkk_it66?igsh=Nm9mcGwzYTRsamZ2&utm_source=qr" class="button" target="_blank">
+          <img src="Instagram_logo_2022.svg.webp" alt="Instagram Logo">
+          Instagram
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const startBtn = document.getElementById('startBtn');
+    const introVideo = document.getElementById('introVideo');
+    const introContainer = document.getElementById('introContainer');
+    const mainContent = document.getElementById('mainContent');
+
+    startBtn.addEventListener('click', () => {
+      startBtn.style.display = 'none';
+      introVideo.style.display = 'block';
+      introVideo.play().catch(err => console.log(err));
+    });
+
+    introVideo.addEventListener('ended', () => {
+      introContainer.style.display = 'none';
+      mainContent.style.display = 'flex';
+      mainContent.style.flexDirection = 'column';
+      mainContent.style.justifyContent = 'center';
+      mainContent.style.alignItems = 'center';
+      mainContent.style.minHeight = '100vh';
+      mainContent.style.width = '100%';
+    });
+  </script>
+
+</body>
+</html>
